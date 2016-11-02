@@ -10,6 +10,6 @@
 ## Refactoring - due by EOD Tuesday (11/8)
 
 
-## Look & Feel - due by EOD Tuesday (11/8)
+## Look & Feel - due by EOD Wednesday (11/9)
 
 
