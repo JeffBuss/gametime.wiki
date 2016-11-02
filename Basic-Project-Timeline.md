@@ -1,6 +1,9 @@
 ## Basic Functionality - due by EOD Friday (11/4)
 
 
+## Testing - due by EOD Saturday (11/5)
+
+
 ## Upgrades - due by EOD Monday (11/7)
 
 
@@ -9,6 +12,4 @@
 
 ## Look & Feel - due by EOD Tuesday (11/8)
 
-
-## Testing - due by 12pm on Wednesday (11/9)
 
