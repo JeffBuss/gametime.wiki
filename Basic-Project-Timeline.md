@@ -32,7 +32,7 @@ Scoreboard/sidebars
 * Brick creation process (SJ comment - I think we need to better understand how this is working)
 
 ## Final User Interface Design - due by EOD Wednesday (11/9)
-Clean-up CSS
-Make sure images are crisp and clean
-No wasted space
+* Clean-up CSS
+* Make sure images are crisp and clean
+* No wasted space
 
