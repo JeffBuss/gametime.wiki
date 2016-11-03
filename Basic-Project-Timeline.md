@@ -10,8 +10,8 @@ Scoreboard/sidebars
 
 
 ## Testing - due by EOD Saturday (11/5)
-3 Rating - Full testing suite for paddle, ball, bricks and their interaction
-4 Rating - full testing for all functionality and features with no gaps
+* 3 Rating - Full testing suite for paddle, ball, bricks and their interaction
+* 4 Rating - full testing for all functionality and features with no gaps
 
 
 ## Upgrades - due by EOD Monday (11/7)
