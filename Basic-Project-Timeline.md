@@ -1,12 +1,12 @@
 ## Basic Functionality - due by EOD Friday (11/4)
-Brick collision/destruction
-Separate business-logic code from view-related code (from rubric)
-Game controls - start (enter/return), pause (P), restart (esc), return to welcome screen (Q)
-Welcome Screen
-Play Screen
-Lose Screen
-Win Screen
-Scoreboard/sidebars
+* Brick collision/destruction
+* Separate business-logic code from view-related code (from rubric)
+* Game controls - start (enter/return), pause (P), restart (esc), return to welcome screen (Q)
+* Welcome Screen
+* Play Screen
+* Lose Screen
+* Win Screen
+* Scoreboard/sidebars
 
 
 ## Testing - due by EOD Saturday (11/5)
