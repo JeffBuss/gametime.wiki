@@ -26,6 +26,7 @@
 * Paddle Size
 * Brick placement
 * Special brick interactions (unbreakable, penalty bricks, increase/decrease ball speed bricks, some other dumb crap
+* Center of paddle sends ball straight up
 
 ## Refactoring - due by 12pm Wednesday (11/9)
 * Draw function
